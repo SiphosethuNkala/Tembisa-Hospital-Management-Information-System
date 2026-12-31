@@ -28,8 +28,7 @@ My responsibilities included:
 - Preparing the Business Requirements Document (BRD).
 - Developing the Software Requirements Specification (SRS).
 - Documenting AS-IS and TO-BE business processes.
-- Creating UML use case, activity, sequence and class diagrams.
-- Designing the Entity Relationship Diagram (ERD).
+- Creating UML use case.
 - Developing the database structure using MySQL.
 - Creating an eight-screen UI/UX prototype in Figma.
 - Preparing and executing database-related test cases.
